@@ -6,10 +6,10 @@ Route:
 
 ***
 
-Technologies:  
-1. ES2015 
+Technologies:    
+1. ES2015   
 2. Heroku  
 3. React/Redux  
 4. Mocha  
 5. CSSO  
-6. Express
+6. Express  
